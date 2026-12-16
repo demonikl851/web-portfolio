@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Частный веб-мастер — сайты для малого бизнеса</title>
+  <meta name="description" content="Делаю удобные сайты для малого бизнеса и частных мастеров: визитки, небольшие каталоги, калькуляторы и формы заявок. Делаю с нуля, проверяю на телефонах, помогаю с запуском." />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================= HEADER ============================= -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+
+      <a href="#top" class="logo" aria-label="Частный веб-мастер — на главную">
+        Частный веб-мастер
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#projects">Работы</a></li>
+          <li class="nav__item"><a class="nav__link" href="#skills">Чем помогу</a></li>
+          <li class="nav__item"><a class="nav__link" href="#process">Как работаем</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contacts">Связаться</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#contacts" class="btn btn--primary btn--sm header__cta">Обсудить задачу</a>
+
+        <button class="burger" id="burger" type="button"
+                aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================= HERO ============================= -->
+    <section class="hero">
+      <div class="container hero__inner">
+
+        <div class="hero__content">
+          <h1 class="hero__title">Делаю удобные сайты для малого бизнеса и частных мастеров</h1>
+
+          <p class="hero__subtitle">
+            Помогаю автосервисам, магазинам и специалистам бьюти-сферы выйти в интернет.
+            Делаю с нуля, настраиваю расчёт стоимости, фильтры товаров и отправку заявок —
+            чтобы сайт одинаково хорошо открывался и на компьютере, и с телефона.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">Посмотреть примеры работ</a>
+            <a href="https://t.me/ТВОЙ_НИК_В_TG" class="btn btn--ghost" data-link="telegram"
+               target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+          </div>
+        </div>
+
+        <aside class="card approach" aria-labelledby="approach-title">
+          <h2 class="approach__title" id="approach-title">Коротко о подходе</h2>
+          <ul class="approach__list">
+            <li class="approach__item">
+              Без конструкторов и ежемесячных платежей — отдаю чистые файлы, сайт полностью ваш.
+            </li>
+            <li class="approach__item">
+              Сразу проверяю на смартфонах — большинство клиентов заходят именно с телефона.
+            </li>
+            <li class="approach__item">
+              Помогаю с запуском — выгружаю готовый проект на хостинг и подключаю ссылку.
+            </li>
+          </ul>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ============================= SKILLS ============================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section__title">Какие задачи решаю</h2>
+
+        <div class="grid grid--skills">
+
+          <article class="card skill">
+            <h3 class="skill__title">Сайты услуг и визитки</h3>
+            <p class="skill__text">
+              Для мастеров, студий и сервисов, где клиенту важно сразу увидеть прайс,
+              примеры работ и кнопку записи.
+            </p>
+          </article>
+
+          <article class="card skill">
+            <h3 class="skill__title">Небольшие каталоги</h3>
+            <p class="skill__text">
+              Удобная витрина товаров с фильтрами по категориям, размерам или брендам.
+            </p>
+          </article>
+
+          <article class="card skill">
+            <h3 class="skill__title">Калькуляторы и формы</h3>
+            <p class="skill__text">
+              Чтобы посетитель сам прикинул итоговую цену и сразу оставил заявку на сайте.
+            </p>
+          </article>
+
+          <article class="card skill">
+            <h3 class="skill__title">Запуск и правки</h3>
+            <p class="skill__text">
+              Доработка готовых страниц, адаптация под мобильные устройства
+              и публикация сайта в интернете.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= PROJECTS ============================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title">Примеры работ</h2>
+
+        <div class="grid grid--projects">
+
+          <!-- Карточка 1: Автомеханика -->
+          <article class="card project">
+            <div class="preview">
+              <a class="project-preview-link" href="https://demonikl851.github.io/autolux/"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Открыть сайт «Автомеханика» в новой вкладке">
+                <img class="preview__img" src="img/auto.png"
+                     alt="Сайт автосервиса: первый экран с перечнем услуг и записью" loading="lazy" />
+              </a>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Автомеханика</h3>
+              <p class="project__text">Сайт автосервиса с прайсом, списком услуг и записью на ремонт.</p>
+              <a class="btn btn--ghost btn--sm project__link"
+                 href="https://demonikl851.github.io/autolux/"
+                 target="_blank" rel="noopener noreferrer">Открыть сайт</a>
+            </div>
+          </article>
+
+          <!-- Карточка 2: Магазин кроссовок -->
+          <article class="card project">
+            <div class="preview">
+              <a class="project-preview-link" href="https://demonikl851.github.io/kickstep-store./"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Открыть сайт «Магазин кроссовок» в новой вкладке">
+                <img class="preview__img" src="img/sneakers.png"
+                     alt="Магазин кроссовок: витрина товаров с фильтрами по бренду и размеру" loading="lazy" />
+              </a>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Магазин кроссовок</h3>
+              <p class="project__text">Небольшой каталог: фильтры по бренду и размеру, корзина и оформление заказа.</p>
+              <a class="btn btn--ghost btn--sm project__link"
+                 href="https://demonikl851.github.io/kickstep-store./"
+                 target="_blank" rel="noopener noreferrer">Открыть сайт</a>
+            </div>
+          </article>
+
+          <!-- Карточка 3: Студия маникюра Aura Nails (два экрана) -->
+          <article class="card project">
+            <div class="preview preview--gallery" data-gallery>
+              <a class="project-preview-link" href="https://demonikl851.github.io/Nogotok/"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Открыть сайт «Aura Nails» в новой вкладке">
+                <img class="preview__img is-active" src="img/nails1.png"
+                     alt="Студия маникюра Aura Nails: главный экран" data-frame="1" loading="lazy" />
+                <img class="preview__img" src="img/nails2.png"
+                     alt="Студия маникюра Aura Nails: калькулятор стоимости" data-frame="2" loading="lazy" />
+              </a>
+
+              <!-- Переключатель лежит ВНЕ ссылки: клик меняет только кадр -->
+              <div class="preview__switch" role="group" aria-label="Экраны сайта Aura Nails">
+                <button class="preview__dot is-active" type="button" data-goto="1"
+                        aria-label="Показать главный экран">1</button>
+                <button class="preview__dot" type="button" data-goto="2"
+                        aria-label="Показать калькулятор стоимости">2</button>
+              </div>
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Студия маникюра Aura Nails</h3>
+              <p class="project__text">Два экрана: запись на услуги и калькулятор, где клиент сам видит итоговую цену.</p>
+              <a class="btn btn--ghost btn--sm project__link"
+                 href="https://demonikl851.github.io/Nogotok/"
+                 target="_blank" rel="noopener noreferrer">Открыть сайт</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= PROCESS ============================= -->
+    <section class="section" id="process">
+      <div class="container">
+        <h2 class="section__title">Как мы будем работать</h2>
+
+        <div class="grid grid--process">
+
+          <article class="card step">
+            <span class="step__num">01</span>
+            <h3 class="step__title">Обсуждаем задачу</h3>
+            <p class="step__text">
+              Вы рассказываете о бизнесе, показываете примеры, которые нравятся.
+              Я помогаю составить структуру страниц.
+            </p>
+          </article>
+
+          <article class="card step">
+            <span class="step__num">02</span>
+            <h3 class="step__title">Собираю прототип и дизайн</h3>
+            <p class="step__text">
+              Показываю первый экран и расположение блоков, чтобы вы сразу видели,
+              как будет выглядеть сайт.
+            </p>
+          </article>
+
+          <article class="card step">
+            <span class="step__num">03</span>
+            <h3 class="step__title">Делаю и настраиваю</h3>
+            <p class="step__text">
+              Делаю адаптив под смартфоны, подключаю калькуляторы, фильтры и формы заявок.
+            </p>
+          </article>
+
+          <article class="card step">
+            <span class="step__num">04</span>
+            <h3 class="step__title">Запускаем в сеть</h3>
+            <p class="step__text">
+              Помогаю выложить сайт на хостинг, привязать домен и передаю вам все исходные файлы.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= CONTACTS ============================= -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <h2 class="section__title">Обсудим ваш сайт</h2>
+        <p class="contacts__lead">
+          Напишите в удобный мессенджер — обычно отвечаю в течение 15–30 минут.
+          Расскажите в двух словах, чем занимаетесь, и я предложу варианты.
+        </p>
+
+        <div class="contacts__grid">
+
+          <!-- Прямые кнопки в мессенджеры -->
+          <div class="contacts__direct">
+            <a class="btn btn--tg" href="https://t.me/ТВОЙ_НИК_В_TG" data-link="telegram"
+               target="_blank" rel="noopener noreferrer">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+              </svg>
+              Написать в Telegram
+            </a>
+
+            <a class="btn btn--max" href="https://max.ru/ТВОЙ_НИК_ИЛИ_ССЫЛКА_MAX" data-link="max"
+               target="_blank" rel="noopener noreferrer">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              Написать в MAX
+            </a>
+
+            <p class="contacts__note">
+              Если удобнее, заполните форму справа — сообщение соберётся само
+              и откроется в выбранном мессенджере.
+            </p>
+          </div>
+
+          <!-- Мини-форма быстрого брифа -->
+          <form class="card brief" id="brief-form" novalidate>
+            <div class="field">
+              <label class="field__label" for="brief-name">Как к вам обращаться</label>
+              <input class="field__input" type="text" id="brief-name" name="name"
+                     placeholder="Например, Алексей" autocomplete="name" />
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="brief-type">Какой сайт нужен</label>
+              <select class="field__input field__select" id="brief-type" name="type">
+                <option value="Сайт услуг / визитка">Сайт услуг / визитка</option>
+                <option value="Небольшой каталог товаров">Небольшой каталог товаров</option>
+                <option value="Сайт для онлайн-школы / курса">Сайт для онлайн-школы / курса</option>
+                <option value="Другая задача">Другая задача</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="brief-message">Коротко о задаче</label>
+              <textarea class="field__input field__textarea" id="brief-message" name="message"
+                        rows="4" placeholder="Нужен сайт для автосервиса с прайсом и записью"></textarea>
+            </div>
+
+            <div class="brief__actions">
+              <button class="btn btn--tg" type="button" data-send="telegram">
+                Отправить через Telegram
+              </button>
+              <button class="btn btn--max" type="button" data-send="max">
+                Отправить через MAX
+              </button>
+            </div>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">Частный веб-мастер • Разработка сайтов для бизнеса</p>
+
+      <nav class="footer__nav" aria-label="Разделы сайта">
+        <a class="footer__link" href="#projects">Работы</a>
+        <a class="footer__link" href="#skills">Чем помогу</a>
+        <a class="footer__link" href="#process">Как работаем</a>
+        <a class="footer__link" href="#contacts">Связаться</a>
+        <a class="footer__link footer__top" href="#top">Наверх ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Всплывающее уведомление (для копирования заявки) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
